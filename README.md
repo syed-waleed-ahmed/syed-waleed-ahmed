@@ -1,7 +1,7 @@
 <h1 align="center">Syed Waleed Ahmed</h1>
 
 <p align="center">
-  <strong>AI / ML Engineer · LLM Agents, RAG, Model Evaluation & Applied Machine Learning</strong>
+  <strong>AI Software Engineer · LLM Agents, RAG, Model Evaluation & Applied Machine Learning</strong>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 
 | | |
 | --- | --- |
-| **Focus** | AI Engineering, LLM Applications, Applied Machine Learning |
+| **Focus** | AI Software Engineering, LLM Applications, Applied Machine Learning |
 | **Education** | MSc Automation Engineering, University of Bologna — completed **October 2026** |
 | **Recent Experience** | AI-engineering thesis internship at **MemorAIz S.r.l.**, Bologna |
 | **Looking for** | Early-career AI/ML Engineering roles across Europe |
@@ -72,7 +72,7 @@ More project details on [syedwaleedahmed.me](https://syedwaleedahmed.me/#project
 
 ## Experience
 
-### Master's Thesis Internship — AI Engineering · MemorAIz S.r.l.
+### Master's Thesis Internship — AI Software Engineering · MemorAIz S.r.l.
 
 *Bologna, Italy · February–September 2026*
 
