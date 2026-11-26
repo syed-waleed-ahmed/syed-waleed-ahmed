@@ -37,8 +37,9 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 | **Focus** | AI Software Engineering, LLM Applications, Applied Machine Learning |
 | **Education** | MSc Automation Engineering, University of Bologna — completed **October 2026** |
 | **Recent Experience** | AI-engineering thesis internship at **MemorAIz S.r.l.**, Bologna |
-| **Looking for** | Early-career AI/ML Engineering roles across Europe |
+| **Looking for** | Early-career AI, backend and ML engineering roles across Europe |
 | **Based in** | Bologna, Italy · open to relocation within the EU |
+| **Work authorisation** | No visa sponsorship required in Italy |
 | **Languages** | Urdu (native) · English (fluent) · Italian (elementary, A1) |
 
 ## Featured AI/ML Projects
@@ -136,5 +137,5 @@ Coursework: Machine Learning I & II, Deep Learning, Modelling, Dynamics & Kinema
 ---
 
 <p align="center">
-  <sub>Building reliable AI systems, one test and one failure mode at a time. Open to early-career AI/ML engineering opportunities.</sub>
+  <sub>Building reliable AI systems, one test and one failure mode at a time. Open to early-career AI, backend and ML engineering roles.</sub>
 </p>
