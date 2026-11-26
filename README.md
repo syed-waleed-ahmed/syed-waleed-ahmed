@@ -47,18 +47,18 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Self-Correcting Multi-Agent RAG**](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG) | Hybrid BM25 and vector retrieval; a guardrail agent drops off-topic chunks and an evaluator grades each answer against its sources, correcting weak ones in a bounded loop that keeps the best attempt. Adds a tool-using agent with read-only SQL and private uploads. Hybrid search lifted recall@5 from 0.967 to 0.992 over dense retrieval on a 60-question golden set; **347 tests**. [Live demo](https://scrag-web.onrender.com/) | Python · FastAPI · PostgreSQL / pgvector · Next.js · Groq · Docker |
+| [**Self-Correcting Multi-Agent RAG**](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG) | Hybrid BM25 and vector retrieval; a guardrail agent drops off-topic chunks and an evaluator grades each answer against its sources, correcting weak ones in a bounded loop that keeps the best attempt. Adds a tool-using agent with read-only SQL and private uploads. Load-tested to 300 simulated users with no failures (model stubbed). On 60 author-written questions hybrid search was never worse than dense on recall, but its recall@5 gain (0.967 to 0.992) is two questions, with a 95% interval that includes zero; **347 tests**. [Live demo](https://scrag-web.onrender.com/) | Python · FastAPI · PostgreSQL / pgvector · Next.js · Groq · Docker |
 | [**Campaign Forge**](https://github.com/syed-waleed-ahmed/Multi-Agent-Workflow) | Multi-agent platform that turns a product brief into a reviewed, evidence-backed campaign: 28 agents and 14 workflow templates, checkpointed runs that pause on a quota and resume, research citations checked against retrieved evidence, and an Evaluation Lab with 14 prompt-injection cases. **794 tests, 97% branch coverage**. [Live demo](https://campaign-forge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · SQLite |
 | [**AI Workflow Assistant**](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant) | AI data analyst for spreadsheets: a LangGraph agent plans the analysis and calls deterministic pandas tools, and every figure in the report is checked against the computation behind it; nothing the model writes is executed as code. Charts, follow-up questions and exports; **508 tests** across backend and frontend. [Live demo](https://ai-workflow-assistant-app.vercel.app) | Python · FastAPI · LangGraph · pandas · PostgreSQL · Next.js |
-| [**Multi-Agent Research Team**](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team) | Research, coding and manager agents search the web, write runnable code examples and deliver a cited Markdown report, with every agent step, search, retry and provider fallback streamed live to the browser. Each link in the report is checked against the URLs the search actually retrieved. Persisted jobs with restart recovery, per-stage provider fallbacks and per-visitor quotas keep it running on free tiers; web app and CLI share one engine. **259 tests** across pytest, Vitest and Playwright. [Live demo](https://multi-agent-research-team-aasz.onrender.com) | Python · CrewAI · LiteLLM · FastAPI · React · Groq · Serper · PostgreSQL |
+| [**Multi-Agent Research Team**](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team) | Research, coding and manager agents search the web, write code examples and deliver a cited Markdown report, with every agent step, search, retry and provider fallback streamed live to the browser. Each link in the report is checked against the URLs the search actually retrieved, and code examples are parsed, not run; report quality is not yet measured. Persisted jobs with restart recovery, per-stage provider fallbacks and per-visitor quotas keep it running on free tiers; web app and CLI share one engine. **259 tests** across pytest, Vitest and Playwright. [Live demo](https://multi-agent-research-team-aasz.onrender.com) | Python · CrewAI · LiteLLM · FastAPI · React · Groq · Serper · PostgreSQL |
 | **MemorAIz Onboarding Assistant**<br><sub>Private repository · MemorAIz</sub> | Built at MemorAIz: a Mastra agent interviews new clients and fills a six-field company-profile canvas while they chat, and answers questions about MemorAIz with RAG over PostgreSQL and pgvector. OpenAI and Gemini race on every message; the first to stream wins and the slower run is cancelled. Keeps the full conversation with stop, edit and regenerate, checks conversation ownership on every API route, and includes a RAGAS benchmark comparing the two models. English and Italian. [Live demo](https://memoraiz-onboarding.vercel.app) | TypeScript · Next.js · Mastra · PostgreSQL / pgvector · OpenAI · Gemini |
 
 ### Evaluation & Fine-Tuning
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**LLM-as-Judge**](https://github.com/syed-waleed-ahmed/LLM-as-Judge) | Evaluation platform that grades LLM outputs with an LLM judge: pairwise, pointwise, reference-based, ranking, RAG faithfulness and agent trajectories. Judges each pair in both orders to offset position bias, and flags suspected prompt injection, verbosity bias and self-preference. Published on [PyPI](https://pypi.org/project/llm-as-judge-platform/) as one engine behind a library, CLI, REST API and dashboard; **98% test coverage**. [Live demo](https://llm-as-judge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · Ollama |
-| [**FastAPI Niche Assistant**](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model) | Small language model fine-tuned with LoRA on FastAPI questions (Qwen2.5-Coder-1.5B), merged and quantized to a 1 GB GGUF and served by llama.cpp on CPU behind an OpenAI-compatible streaming API, with opt-in retrieval over the FastAPI docs. An eval gate decides each release: the Qwen fine-tune scored **0.666 against 0.546** for the TinyLlama release it replaced, on a 108-item held-out set. Weights on the [Hugging Face Hub](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf). [Live demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) | Python · PEFT / LoRA · llama.cpp · FastAPI · Cloudflare Workers · Google Cloud Run |
+| [**LLM-as-Judge**](https://github.com/syed-waleed-ahmed/LLM-as-Judge) | Evaluation platform that grades LLM outputs with an LLM judge: pairwise, pointwise, reference-based, ranking, RAG faithfulness and agent trajectories. Judges each pair in both orders to offset position bias, and flags suspected prompt injection, verbosity bias and self-preference with heuristics (such as a 2x length ratio) not yet validated against human labels. Published on [PyPI](https://pypi.org/project/llm-as-judge-platform/) as one engine behind a library, CLI, REST API and dashboard; **98% test coverage**. [Live demo](https://llm-as-judge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · Ollama |
+| [**FastAPI Niche Assistant**](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model) | Small language model fine-tuned with LoRA on FastAPI questions (Qwen2.5-Coder-1.5B), merged and quantized to a 1 GB GGUF and served by llama.cpp on CPU behind an OpenAI-compatible streaming API, with opt-in retrieval over the FastAPI docs. An eval gate decides each release. On 108 held-out items the fine-tune beat its untuned base model by **0.114** (95% CI 0.069 to 0.160, paired bootstrap) on a composite of keyword recall, code that parses and ROUGE-L; the data is partly model-drafted and no human has graded the answers. Weights on the [Hugging Face Hub](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf). [Live demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) | Python · PEFT / LoRA · llama.cpp · FastAPI · Cloudflare Workers · Google Cloud Run |
 
 ### Machine Learning, Computer Vision & Robotics
 
@@ -68,11 +68,11 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 | [**Visual Inspection of Connecting Rods**](https://github.com/syed-waleed-ahmed/Visual-Inspection-of-Motorcycle-Connecting-Rods) | Course project: a classical computer-vision pipeline that classifies motorcycle connecting rods by hole count and measures their position, orientation, length, width and hole diameters, using Otsu thresholding, connected components, contours and image moments. It stays robust to distractor objects and scattered iron powder. | Python · OpenCV · NumPy · SciPy |
 | [**TIAGo Autonomous Pick-and-Place**](https://github.com/syed-waleed-ahmed/tiago-autonomous-pick-and-place) | Master's team project. A mobile manipulator maps an unknown environment, localizes from an unfamiliar starting pose, discovers workstations using ArUco markers, and completes an ordered pick-and-place task without teleoperation. Global localization converged in every run. | ROS 2 Humble · Nav2 · SLAM · AMCL · ArUco · Gazebo · Python |
 
-More project details on [syedwaleedahmed.me](https://syedwaleedahmed.me/#projects).
+Case studies with the architecture, evaluation and limits of six of these are on [syedwaleedahmed.me](https://syedwaleedahmed.me/#work).
 
 ## Experience
 
-### Master's Thesis Internship — AI Software Engineering · MemorAIz S.r.l.
+### AI Software Engineering Intern (Master's Thesis) · MemorAIz S.r.l.
 
 *Bologna, Italy · February–September 2026*
 
@@ -81,8 +81,8 @@ Built **RemindrAI**, an embeddable, multi-tenant reminder and multi-channel comm
 - Conversational reminder scheduling and delivery across Email, WhatsApp, Telegram and Discord, packaged as a reusable Mastra capability.
 - Retry-safe delivery with atomic database claims, per-channel idempotency, database-owned retries and backoff, dead-letter handling and provider-status reconciliation.
 - Identity and ownership kept outside model-controlled tool arguments, reducing the risk of cross-user reminder redirection through prompt injection.
-- A 92-case LLM evaluation set; the connected three-repository ecosystem has **985 automated tests** across its combined test suites.
-- Control plane with tenant isolation, per-organization API keys, plans and quotas, and audited data export and erasure; deployed in an EU-pinned Vercel configuration with the H-FARM Student Assistant as its **first tenant**.
+- A 92-case LLM evaluation set that caught real prompt regressions, and **670 backend tests**, including 25 failure-injection tests against real SQL.
+- Tenant isolation, per-organization API keys, quotas, audited data export and erasure, and a Next.js operator console; packaged as a Mastra capability and integrated into the H-FARM Student Assistant as its **first pilot tenant**.
 
 I also built the **MemorAIz Onboarding Assistant**, listed under the projects above.
 
@@ -92,9 +92,9 @@ The RemindrAI and onboarding repositories are proprietary to MemorAIz. I'm happy
 
 *Jelgava, Latvia · Remote, part-time · January–April 2026*
 
-- XGBoost models for grocery-product matching across Italian supermarket listings: **97.5% held-out matching accuracy** against a 95% target, with a **0.995 ROC-AUC**; a separate classifier reached **99.5% held-out accuracy across 16 product categories**.
-- Cleaned and parsed more than **81K loaded product records**, engineering text, brand, quantity and price features, hard negatives and per-fold class weights.
-- Inference that grouped **24K+ unlabelled products**, using TF-IDF candidate shortlisting and guardrails against implausible matches.
+- XGBoost models that match grocery products across seven Italian supermarket chains: **97.5% accuracy** and **0.995 ROC-AUC** on held-out product pairs, from engineered text, brand, quantity and price features.
+- Processed **81K Italian-language product records**, validated with 5-fold cross-validation and feature ablations.
+- A TF-IDF shortlist inference pipeline with brand and similarity guardrails that scored **24K unlabelled products** and proposed candidate matches for 9.2K of them.
 
 ### Tech Trainee · Jubilee Life Insurance Co. Ltd.
 
@@ -119,16 +119,16 @@ Coursework: Machine Learning I & II, Deep Learning, Modelling, Dynamics & Kinema
 `RAG` `Multi-Agent Systems` `Tool Calling` `LangChain` `LangGraph` `CrewAI` `Mastra` `Vercel AI SDK` `OpenAI SDK` `LiteLLM` `Groq` `Hugging Face` `PEFT / LoRA` `llama.cpp / GGUF` `LLM Evaluation`
 
 **Machine Learning & Computer Vision**  
-`PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `OpenCV` `pandas` `NumPy` `SciPy` `Feature Engineering` `Model Evaluation`
+`PyTorch` `scikit-learn` `XGBoost` `OpenCV` `pandas` `NumPy` `SciPy` `Feature Engineering` `Model Evaluation`
 
 **Languages**  
 `Python` `TypeScript` `JavaScript` `SQL` `C++ (academic)`
 
 **Data & Storage**  
-`PostgreSQL` `pgvector` `Turso / libSQL` `FAISS` `MySQL` `SQL Server` `MongoDB` `Kafka` `ETL`
+`PostgreSQL` `pgvector` `Turso / libSQL` `FAISS` `MySQL` `SQL Server` `ETL`
 
 **Serving, Backend & MLOps**  
-`FastAPI` `Next.js` `React` `Node.js` `Streamlit` `REST APIs` `Server-Sent Events` `Docker` `Kubernetes` `Terraform` `Vercel` `Google Cloud Run` `Cloudflare Workers` `GitHub Actions` `CI/CD`
+`FastAPI` `Next.js` `React` `Node.js` `Streamlit` `REST APIs` `Server-Sent Events` `Docker` `Vercel` `Google Cloud Run` `Cloudflare Workers` `GitHub Actions` `CI/CD`
 
 **Testing & Quality**  
 `pytest` `Vitest` `Playwright` `ruff` `mypy` `Git`
