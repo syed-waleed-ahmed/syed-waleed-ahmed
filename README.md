@@ -35,8 +35,8 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 | | |
 | --- | --- |
 | **Focus** | AI Software Engineering, LLM Applications, Applied Machine Learning |
-| **Education** | MSc Automation Engineering, University of Bologna — completed **October 2026** |
-| **Recent Experience** | AI-engineering thesis internship at **MemorAIz S.r.l.**, Bologna |
+| **Recent Experience** | AI Software Engineer (Master's thesis internship) at **MemorAIz S.r.l.**, Bologna |
+| **Education** | MSc Automation Engineering, University of Bologna, **2026** |
 | **Looking for** | Early-career AI, backend and ML engineering roles across Europe |
 | **Based in** | Bologna, Italy · open to relocation within the EU |
 | **Work authorisation** | No visa sponsorship required in Italy |
@@ -73,7 +73,7 @@ Case studies with the architecture, evaluation and limits of six of these are on
 
 ## Experience
 
-### AI Software Engineering Intern (Master's Thesis) · MemorAIz S.r.l.
+### AI Software Engineer (Master's Thesis Internship) · MemorAIz S.r.l.
 
 *Bologna, Italy · February–September 2026*
 
@@ -89,15 +89,15 @@ I also built the **MemorAIz Onboarding Assistant**, listed under the projects ab
 
 The RemindrAI and onboarding repositories are proprietary to MemorAIz. I'm happy to discuss the architecture and engineering decisions within appropriate confidentiality boundaries.
 
-### Data Clustering & AI Model Intern · Fruugle SIA
+### Machine Learning Intern (part-time) · Fruugle SIA
 
-*Jelgava, Latvia · Remote, part-time · January–April 2026*
+*Latvia · Remote, part-time · January–April 2026*
 
-- XGBoost models that match grocery products across seven Italian supermarket chains: **97.5% accuracy** and **0.995 ROC-AUC** on held-out product pairs, from engineered text, brand, quantity and price features.
-- Processed **81K Italian-language product records**, validated with 5-fold cross-validation and feature ablations.
-- A TF-IDF shortlist inference pipeline with brand and similarity guardrails that scored **24K unlabelled products** and proposed candidate matches for 9.2K of them.
+- XGBoost models that match the same grocery product across seven supermarket chains in Italy: **97.5% accuracy** and **0.995 ROC-AUC** on a balanced held-out set of product pairs, from engineered text, brand, quantity and price features.
+- Processed **81K product records**, validated with 5-fold cross-validation (97.6% against 95.8% for a logistic-regression baseline) and feature ablations.
+- A batch inference pipeline, a TF-IDF shortlist with brand and similarity guardrails, that scored **24K unlabelled products** and proposed candidate matches for 9.2K of them for review.
 
-### Tech Trainee · Jubilee Life Insurance Co. Ltd.
+### Technology Trainee, Software and Data · Jubilee Life Insurance Co. Ltd.
 
 *Karachi, Pakistan · January–October 2024*
 
@@ -126,7 +126,7 @@ Coursework: Machine Learning I & II, Deep Learning, Modelling, Dynamics & Kinema
 `Python` `TypeScript` `JavaScript` `SQL` `C++ (academic)`
 
 **Data & Storage**  
-`PostgreSQL` `pgvector` `Turso / libSQL` `FAISS` `MySQL` `SQL Server` `ETL`
+`PostgreSQL` `pgvector` `Turso / libSQL` `Redis (Upstash)` `MySQL` `SQL Server` `ETL`
 
 **Serving, Backend & MLOps**  
 `FastAPI` `Next.js` `React` `Node.js` `Streamlit` `REST APIs` `Server-Sent Events` `Docker` `Vercel` `Google Cloud Run` `Cloudflare Workers` `GitHub Actions` `CI/CD`
