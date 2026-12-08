@@ -123,7 +123,7 @@ Coursework: Machine Learning I & II, Deep Learning, Modelling, Dynamics & Kinema
 `PyTorch` `scikit-learn` `XGBoost` `OpenCV` `pandas` `NumPy` `SciPy` `Feature Engineering` `Model Evaluation`
 
 **Languages**  
-`Python` `TypeScript` `JavaScript` `SQL` `C++ (academic)`
+`Python` `TypeScript` `JavaScript` `SQL`
 
 **Data & Storage**  
 `PostgreSQL` `pgvector` `Turso / libSQL` `Redis (Upstash)` `MySQL` `SQL Server` `ETL`
