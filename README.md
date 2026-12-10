@@ -102,7 +102,7 @@ The RemindrAI and onboarding repositories are proprietary to MemorAIz. I'm happy
 *Karachi, Pakistan · January–October 2024*
 
 - ETL pipelines processing **100K+ records**, SQL query and stored-procedure optimization (reported response-time reductions of about **40%**), and **15+ SSRS reports and Power BI dashboards**.
-- Internal full-stack applications with React, ASP.NET Core, PHP and MySQL, and SharePoint and CRM workflow automation.
+- Internal full-stack applications with React, ASP.NET Core, PHP and MySQL.
 
 ## Education
 
