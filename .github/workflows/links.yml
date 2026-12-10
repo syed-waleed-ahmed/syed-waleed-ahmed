@@ -1,0 +1,67 @@
+name: Links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    name: Check README links
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # Every link except LinkedIn and Streamlit. A 404, or any other answer
+      # outside 2xx, fails the job.
+      # - LinkedIn answers automated requests with the non-standard status 999
+      #   whether or not the profile exists, so it cannot be checked from CI.
+      # - Streamlit links are checked in the next step.
+      # - The Render free-tier demos cold-start and can take a minute or more
+      #   to answer, hence the long timeout and the retries.
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >-
+            --no-progress
+            --verbose
+            --timeout 120
+            --max-retries 2
+            --retry-wait-time 10
+            --exclude '^https://(www\.)?linkedin\.com/'
+            --exclude '^https://share\.streamlit\.io/'
+            --exclude '^https://[a-z0-9-]+\.streamlit\.app(/|$)'
+            README.md
+
+      # Streamlit Community Cloud apps answer 303 and send the client through
+      # a sign-in check on share.streamlit.io that sets cookies. With a cookie
+      # jar lychee follows that chain to the app's real status: 200, or 404
+      # for an app that no longer exists. 303 is accepted for these two hosts
+      # only, in case the chain cannot complete from CI.
+      - name: Check Streamlit links
+        if: ${{ !cancelled() }}
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          output: lychee/streamlit.md
+          args: >-
+            --no-progress
+            --verbose
+            --timeout 120
+            --max-retries 2
+            --retry-wait-time 10
+            --include '^https://share\.streamlit\.io/'
+            --include '^https://[a-z0-9-]+\.streamlit\.app(/|$)'
+            --cookie-jar '${{ runner.temp }}/streamlit-cookies.json'
+            --accept '200..=299,303'
+            README.md
