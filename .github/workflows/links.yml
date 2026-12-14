@@ -19,7 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
 
       # Every link except LinkedIn and Streamlit. A 404, or any other answer
       # outside 2xx, fails the job.
@@ -29,7 +31,7 @@ jobs:
       # - The Render free-tier demos cold-start and can take a minute or more
       #   to answer, hence the long timeout and the retries.
       - name: Check links
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           fail: true
           args: >-
@@ -50,7 +52,7 @@ jobs:
       # only, in case the chain cannot complete from CI.
       - name: Check Streamlit links
         if: ${{ !cancelled() }}
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           fail: true
           output: lychee/streamlit.md
