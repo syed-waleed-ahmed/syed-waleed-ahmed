@@ -1,2 +1,21 @@
 # graphify knowledge graph (generated locally)
 graphify-out/
+
+# Secrets, keys and machine-local settings: never commit them (.env.example documents the variables)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+!.env.example
+
+# OS, editor and log files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*.log
