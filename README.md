@@ -81,8 +81,9 @@ Fixes sent upstream to LLM observability tools. Each pull request below is open 
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4707) | Bedrock agent runtime (TypeScript): a stream left early never ended its trace span. It now ends in a `finally` block, with eight new tests. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4703) | Strands Agents (Python): tool spans stored the call id outside the spec's `tool.id` attribute. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4709) | Vercel AI SDK (TypeScript): in the legacy `ai.prompt.messages` path, every message part wrote empty tool-call keys and a provider-executed tool result was recorded as a tool call. Tool calls and results now map as they do for `gen_ai.input.messages`. | Open, under review |
+| [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4711) | Bedrock agent runtime (TypeScript): action group invocation details overwrote the function's `tool.parameters`, and the invocation metadata was never exported. Parameters and metadata now land where the Python instrumentor puts them. | Open, under review |
 
-I have also reviewed 14 instrumentation pull requests on OpenInference (December 2026), running each one locally before approving or commenting.
+I also review instrumentation pull requests on OpenInference, running each one locally before approving or commenting. The current list of my pull requests, with their status, is on [OpenInference](https://github.com/Arize-ai/openinference/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed) and [Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed).
 
 ## Experience
 
