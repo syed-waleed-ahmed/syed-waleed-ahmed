@@ -48,7 +48,7 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Self-Correcting RAG**](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG) | Hybrid BM25 + vector retrieval with a guardrail agent that filters off-topic chunks and an evaluator that grades each answer against its sources and corrects weak ones in a bounded loop. Adds a tool-using agent with read-only SQL; load-tested to 300 simulated users (model stubbed). **347 tests**. [Live demo](https://scrag-web.onrender.com/) | Python · FastAPI · PostgreSQL / pgvector · Next.js · Groq · Docker |
+| [**Self-Correcting RAG**](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG) | Hybrid BM25 + vector retrieval with a guardrail agent that filters off-topic chunks and an evaluator that grades each answer against its sources and corrects weak ones in a bounded loop. Adds a tool-using agent with read-only SQL; load-tested locally to 300 simulated users (model stubbed). **347 tests**. [Live demo](https://scrag-web.onrender.com/) | Python · FastAPI · PostgreSQL / pgvector · Next.js · Groq · Docker |
 | [**Campaign Forge**](https://github.com/syed-waleed-ahmed/Campaign-Forge) | Turns a product brief into a reviewed, evidence-backed marketing campaign: 28 agents, 14 workflow templates, checkpointed runs that pause and resume, citations checked against retrieved evidence, and an Evaluation Lab for prompt injection. **794 tests, 97% branch coverage**. [Live demo](https://campaign-forge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · SQLite |
 | [**AI Workflow Assistant**](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant) | AI data analyst for spreadsheets: a LangGraph agent plans the analysis and calls deterministic pandas tools, and the figures in the report's findings are checked against the computation behind them, with untraced ones flagged. Model output is never executed as code. **514 tests**. [Live demo](https://ai-workflow-assistant-app.vercel.app) | Python · FastAPI · LangGraph · pandas · PostgreSQL · Next.js |
 | [**Multi-Agent Research Team**](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team) | Research, coding and manager agents search the web and deliver a cited Markdown report, streaming every step live. Links are checked against the URLs actually retrieved; provider fallbacks and restart recovery keep it running on free tiers. **259 tests** (pytest, Vitest, Playwright). [Live demo](https://multi-agent-research-team-aasz.onrender.com) | Python · CrewAI · LiteLLM · FastAPI · React · Groq · Serper · PostgreSQL |
@@ -58,18 +58,18 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**LLM-as-Judge**](https://github.com/syed-waleed-ahmed/LLM-as-Judge) | Evaluation platform that grades LLM outputs with an LLM judge: pairwise, pointwise, reference-based, ranking, RAG faithfulness and agent trajectories, judging both orders to offset position bias. Published on PyPI as a library, CLI, REST API and dashboard; **98% line coverage** of the library. [Live demo](https://llm-as-judge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · Ollama |
-| [**FastAPI Niche Assistant**](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model) | Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, quantized to a 1 GB GGUF and served on CPU behind an OpenAI-compatible streaming API, with an eval gate on every release. Beats its base model by **+0.102** on 108 held-out items (95% CI 0.057 to 0.147; +0.114 with the training run's scorer). [Hugging Face Hub](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf) · [Live demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) | Python · PEFT / LoRA · llama.cpp · FastAPI · Cloudflare Workers · Google Cloud Run |
+| [**LLM-as-Judge**](https://github.com/syed-waleed-ahmed/LLM-as-Judge) | Evaluation platform that grades LLM outputs with an LLM judge: pairwise, pointwise, reference-based, ranking, RAG faithfulness and agent trajectories, with optional judging in both orders to offset position bias. Not yet validated against human labels. Published on PyPI as a library, CLI and REST API, with a Streamlit dashboard; **98% line coverage** of the library. [Live demo](https://llm-as-judge.streamlit.app/) | Python · Pydantic · FastAPI · Streamlit · Groq · Ollama |
+| [**FastAPI Niche Assistant**](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model) | Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, quantized to a 1 GB GGUF and served on CPU behind an OpenAI-compatible streaming API, with an eval gate on every release. Beats its base model by **+0.102** on 108 held-out items (95% CI 0.057 to 0.147; +0.114 with the training run's scorer) on a lexical composite score; training and evaluation data came from the same partly model-drafted process, and no human has graded the answers. [Hugging Face Hub](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf) · [Live demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) | Python · PEFT / LoRA · llama.cpp · FastAPI · Cloudflare Workers · Google Cloud Run |
 
 ### Machine Learning, Computer Vision & Robotics
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Adversarial Attacks & Defenses**](https://github.com/syed-waleed-ahmed/celeba-adversarial-attacks-defenses) | Group project: FGSM and PGD attacks on a ResNet-18 smile classifier trained on CelebA, with FGSM adversarial training as the defense. PGD cut test accuracy from 93% to 0.05% at ε = 4/255. | Python · PyTorch · torchvision |
-| [**Visual Inspection of Connecting Rods**](https://github.com/syed-waleed-ahmed/Visual-Inspection-of-Motorcycle-Connecting-Rods) | Classical computer-vision pipeline that classifies motorcycle connecting rods and measures their position, orientation, size and hole diameters (Otsu thresholding, contours, image moments), robust to distractor objects and iron powder. | Python · OpenCV · NumPy · SciPy |
+| [**Adversarial Attacks & Defenses**](https://github.com/syed-waleed-ahmed/celeba-adversarial-attacks-defenses) | Group project: FGSM and PGD attacks on a ResNet-18 smile classifier trained on CelebA, with FGSM adversarial training as the defense. PGD cut test accuracy from 93% to 0.05% at ε = 4/255, and FGSM adversarial training did not defend against it (0.77%). | Python · PyTorch · torchvision |
+| [**Visual Inspection of Connecting Rods**](https://github.com/syed-waleed-ahmed/Visual-Inspection-of-Motorcycle-Connecting-Rods) | Group project: classical computer-vision pipeline that classifies motorcycle connecting rods and measures their position, orientation, size and hole diameters (Otsu thresholding, contours, image moments), robust to distractor objects and iron powder. | Python · OpenCV · NumPy · SciPy |
 | [**TIAGo Autonomous Pick-and-Place**](https://github.com/syed-waleed-ahmed/tiago-autonomous-pick-and-place) | Team project: a mobile manipulator maps an unknown environment, localizes globally, finds workstations via ArUco markers and completes an ordered pick-and-place task with no teleoperation. | ROS 2 Humble · Nav2 · SLAM · AMCL · ArUco · Gazebo · Python |
 
-Case studies with the architecture, evaluation and limits of six of these are on [syedwaleedahmed.me](https://syedwaleedahmed.me/#work).
+Case studies with the architecture, evaluation and limits of five of these, and of RemindrAI, are on [syedwaleedahmed.me](https://syedwaleedahmed.me/#work).
 
 ## Experience
 
@@ -110,7 +110,7 @@ The RemindrAI and onboarding repositories are proprietary to MemorAIz. I'm happy
 Thesis: *RemindrAI: An Embeddable, Multi-Tenant Reminder and Multi-Channel Communication Capability for Conversational Applications*
 
 **Erasmus+ Exchange** — University of Twente, Netherlands · *September 2025 – January 2026*  
-Coursework: Machine Learning I & II, Deep Learning, Modelling, Dynamics & Kinematics.
+Coursework: Machine Learning I & II, Deep Learning.
 
 **BE Electrical Engineering** — NED University of Engineering and Technology, Karachi, Pakistan · *October 2019 – August 2023*
 
