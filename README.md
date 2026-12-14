@@ -71,6 +71,18 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 
 Case studies with the architecture, evaluation and limits of five of these, and of RemindrAI, are on [syedwaleedahmed.me](https://syedwaleedahmed.me/#work).
 
+### Open-Source Contributions
+
+Fixes sent upstream to LLM observability tools. All three pull requests are open and under review, not merged.
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [**Arize Phoenix**](https://github.com/Arize-ai/phoenix/pull/18744) | TypeScript evals: code evaluators silently ignored a bound input mapping. The fix applies it, with regression tests, and re-keys a shared metrics cache the change would otherwise have bypassed. | Open, under review |
+| [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4707) | Bedrock agent runtime (TypeScript): a stream left early never ended its trace span. It now ends in a `finally` block, with eight new tests. | Open, under review |
+| [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4703) | Strands Agents (Python): tool spans stored the call id outside the spec's `tool.id` attribute. | Open, under review |
+
+I have also reviewed ten instrumentation pull requests on OpenInference, running each one locally before approving or commenting.
+
 ## Experience
 
 ### AI Software Engineer (Master's Thesis Internship) · MemorAIz S.r.l.
