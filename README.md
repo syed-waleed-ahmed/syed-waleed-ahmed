@@ -82,8 +82,9 @@ Fixes sent upstream to LLM observability tools. Each pull request below is open 
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4703) | Strands Agents (Python): tool spans stored the call id outside the spec's `tool.id` attribute. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4709) | Vercel AI SDK (TypeScript): in the legacy `ai.prompt.messages` path, every message part wrote empty tool-call keys and a provider-executed tool result was recorded as a tool call. Tool calls and results now map as they do for `gen_ai.input.messages`. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4711) | Bedrock agent runtime (TypeScript): action group invocation details overwrote the function's `tool.parameters`, and the invocation metadata was never exported. Parameters and metadata now land where the Python instrumentor puts them. | Open, under review |
+| [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4714) | Agent Framework (Python): the span processor rewrote spans from other tracers, so OpenInference LLM and TOOL spans, and the application's own spans, became CHAIN. It now converts only Agent Framework's own spans. | Open, under review |
 
-I also review instrumentation pull requests on OpenInference, running each one locally before approving or commenting. The current list of my pull requests, with their status, is on [OpenInference](https://github.com/Arize-ai/openinference/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed) and [Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed).
+I also review pull requests on OpenInference, Google ADK and Strands Agents, running each one locally before approving or commenting. The current list of my pull requests, with their status, is on [OpenInference](https://github.com/Arize-ai/openinference/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed) and [Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed).
 
 ## Experience
 
