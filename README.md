@@ -73,15 +73,16 @@ Case studies with the architecture, evaluation and limits of five of these, and 
 
 ### Open-Source Contributions
 
-Fixes sent upstream to LLM observability tools. All three pull requests are open and under review, not merged.
+Fixes sent upstream to LLM observability tools. Each pull request below is open and under review, not merged.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [**Arize Phoenix**](https://github.com/Arize-ai/phoenix/pull/18744) | TypeScript evals: code evaluators silently ignored a bound input mapping. The fix applies it, with regression tests, and re-keys a shared metrics cache the change would otherwise have bypassed. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4707) | Bedrock agent runtime (TypeScript): a stream left early never ended its trace span. It now ends in a `finally` block, with eight new tests. | Open, under review |
 | [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4703) | Strands Agents (Python): tool spans stored the call id outside the spec's `tool.id` attribute. | Open, under review |
+| [**OpenInference**](https://github.com/Arize-ai/openinference/pull/4709) | Vercel AI SDK (TypeScript): in the legacy `ai.prompt.messages` path, every message part wrote empty tool-call keys and a provider-executed tool result was recorded as a tool call. Tool calls and results now map as they do for `gen_ai.input.messages`. | Open, under review |
 
-I have also reviewed ten instrumentation pull requests on OpenInference, running each one locally before approving or commenting.
+I have also reviewed 14 instrumentation pull requests on OpenInference (December 2026), running each one locally before approving or commenting.
 
 ## Experience
 
