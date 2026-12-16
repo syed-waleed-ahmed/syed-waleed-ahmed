@@ -132,7 +132,12 @@ Coursework: Machine Learning I & II, Deep Learning.
 
 **BE Electrical Engineering** — NED University of Engineering and Technology, Karachi, Pakistan · *October 2019 – August 2023*
 
-**Certificate:** AWS Cloud Practitioner Essentials — AWS Training and Certification, course completion · *December 2026*
+**Certificates:** AWS Training and Certification, course completions · *December 2026*
+
+- Building Generative AI Applications Using Amazon Bedrock
+- AWS AI Practitioner learning plan, 8 courses: Fundamentals of Machine Learning and Artificial Intelligence; Exploring Artificial Intelligence Use Cases and Applications; Developing Machine Learning Solutions; Developing Generative Artificial Intelligence Solutions; Optimizing Foundation Models; Essentials of Prompt Engineering; Responsible Artificial Intelligence Practices; Security, Compliance, and Governance for AI Solutions
+- AWS ML Engineer Associate Curriculum Overview
+- AWS Cloud Practitioner Essentials
 
 ## Technical Skills
 
