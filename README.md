@@ -132,6 +132,8 @@ Coursework: Machine Learning I & II, Deep Learning.
 
 **BE Electrical Engineering** — NED University of Engineering and Technology, Karachi, Pakistan · *October 2019 – August 2023*
 
+**Certificate:** AWS Cloud Practitioner Essentials — AWS Training and Certification, course completion · *December 2026*
+
 ## Technical Skills
 
 **LLM & Agent Engineering**  
