@@ -73,7 +73,7 @@ Case studies with the architecture, evaluation and limits of five of these, and 
 
 ### Open-Source Contributions
 
-Fixes sent upstream to LLM observability tools, Google's Agent Development Kit and ByteDance's DeerFlow. Each pull request below is open and under review, not merged.
+Fixes sent upstream to LLM observability tools, Google's Agent Development Kit, ByteDance's DeerFlow and the AWS MCP servers. Each pull request below is open and under review, not merged.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
@@ -90,8 +90,9 @@ Fixes sent upstream to LLM observability tools, Google's Agent Development Kit a
 | [**Google ADK**](https://github.com/google/adk-python/pull/8700) | Remote sandbox paths (Python): on Windows, a `Path` given to the E2B, Daytona, OpenSandbox or Agent Engine environment reached the sandbox with backslashes, so `notes/hello.txt` became one file named `notes\hello.txt`, and a `..` in such a path slipped past the escape check. Path objects are now read with forward slashes, with regression tests that also run on Linux. | Open, under review |
 | [**Google ADK**](https://github.com/google/adk-python/pull/8778) | LiteLLM models (Python): a response that used the older OpenAI `function_call` field instead of `tool_calls` lost its function call, so the agent got an empty reply and never ran the tool. Legacy calls now become normal tool calls, streamed or not, with regression tests. | Open, under review |
 | [**ByteDance DeerFlow**](https://github.com/bytedance/deer-flow/pull/9479) | Config loading (Python): a UTF-8 byte-order mark at the start of the default `.env`, as some Windows editors write it, stayed on the first key, so that setting was silently missing when the backend started outside `serve.sh`. The default `.env` is now read with `utf-8-sig`, like the custom env file and the secret files, with regression tests. | Open, under review |
+| [**AWS MCP Servers**](https://github.com/awslabs/mcp/pull/5355) | AWS HealthOmics MCP server (Python): six run batch tools sent `id` and `maxResults` where the `omics` API takes `batchId` and `maxItems`, so botocore rejected every call and none of the tools could be used. They now send the API's parameter names and return its response fields, with tests that validate the requests and sample responses against the botocore model. | Open, under review |
 
-I also review pull requests on OpenInference, Google ADK and Strands Agents, running each one locally before approving or commenting. The current list of my pull requests, with their status, is on [OpenInference](https://github.com/Arize-ai/openinference/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed), [Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed), [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed) and [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed).
+I also review pull requests on OpenInference, Google ADK and Strands Agents, running each one locally before approving or commenting. The current list of my pull requests, with their status, is on [OpenInference](https://github.com/Arize-ai/openinference/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed), [Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed), [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed), [DeerFlow](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed) and [AWS MCP Servers](https://github.com/awslabs/mcp/pulls?q=is%3Apr+author%3Asyed-waleed-ahmed).
 
 ## Experience
 
