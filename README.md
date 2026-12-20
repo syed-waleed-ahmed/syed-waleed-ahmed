@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://syedwaleedahmed.me">Portfolio</a> ·
+  <a href="https://www.syedwaleedahmed.me/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/syed-waleed-ahmed/">LinkedIn</a> ·
   <a href="mailto:syedwaleedahmed9@gmail.com">Email</a> ·
   <a href="https://drive.google.com/file/d/1aYYWTcgosEV3QP3r3O2Hlf3WqqRkBe_x/view?usp=sharing">Resume</a> ·
@@ -69,7 +69,7 @@ I build AI systems around LLMs and machine-learning models, with a focus on the 
 | [**Visual Inspection of Connecting Rods**](https://github.com/syed-waleed-ahmed/Visual-Inspection-of-Motorcycle-Connecting-Rods) | Group project: classical computer-vision pipeline that classifies motorcycle connecting rods and measures their position, orientation, size and hole diameters (Otsu thresholding, contours, image moments), robust to distractor objects and iron powder. | Python · OpenCV · NumPy · SciPy |
 | [**TIAGo Autonomous Pick-and-Place**](https://github.com/syed-waleed-ahmed/tiago-autonomous-pick-and-place) | Team project: a mobile manipulator maps an unknown environment, localizes globally, finds workstations via ArUco markers and completes an ordered pick-and-place task with no teleoperation. | ROS 2 Humble · Nav2 · SLAM · AMCL · ArUco · Gazebo · Python |
 
-Case studies with the architecture, evaluation and limits of five of these, and of RemindrAI, are on [syedwaleedahmed.me](https://syedwaleedahmed.me/#work).
+Case studies with the architecture, evaluation and limits of five of these, and of RemindrAI, are on [www.syedwaleedahmed.me](https://www.syedwaleedahmed.me/#work).
 
 ### Open-Source Contributions
 
