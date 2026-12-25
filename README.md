@@ -28,7 +28,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
 - **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 880+ tests and 98% line coverage.
-- **Open source:** six fixes merged in Google ADK, TensorPass AI Connect and Dreamshift, 21 pull requests open in ten projects, and 54 pull requests by others reviewed (December 2026).
+- **Open source:** six fixes merged in Google ADK, TensorPass AI Connect and Dreamshift, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
 
 ## Experience
 
@@ -112,7 +112,7 @@ Google imports pull requests into its own repository, so GitHub shows the ADK on
 I also review pull requests in OpenInference, Google ADK, Strands Agents and TensorPass AI Connect, and run each one locally before I approve or comment.
 
 <details>
-<summary><strong>21 open pull requests in ten projects (December 2026)</strong></summary>
+<summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
 
 <br>
 
@@ -146,6 +146,7 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents and Ten
 **Other projects**
 
 - [Arize Phoenix #18744](https://github.com/Arize-ai/phoenix/pull/18744) Code evaluators apply their input mapping instead of ignoring it
+- [Microsoft Semantic Kernel #15127](https://github.com/microsoft/semantic-kernel/pull/15127) The Chroma connector's `upsert` updates a record that already exists
 - [AWS MCP Servers #5355](https://github.com/awslabs/mcp/pull/5355) Six HealthOmics batch tools send the parameter names the API expects, so their calls are no longer rejected
 - [A2A Python SDK #1724](https://github.com/a2aproject/a2a-python/pull/1724) The OpenAPI document uses the field names the A2A specification requires
 - [Strands Agents #7489](https://github.com/strands-agents/harness-sdk/pull/7489) A child process that ignores the stop signal is ended after a timeout
