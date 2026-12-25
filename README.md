@@ -83,7 +83,7 @@ Turns a product brief into a reviewed marketing campaign with 28 agents and 14 w
 *Python, Pydantic, FastAPI, Streamlit, SQLite · 1,050+ tests, 98% coverage*
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
-Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider.<br>
+Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
 *Python, CrewAI, LiteLLM, FastAPI, React, PostgreSQL · 500+ tests*
 
 ## Machine learning, computer vision and robotics
