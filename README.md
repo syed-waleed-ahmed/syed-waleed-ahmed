@@ -21,7 +21,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 | **Location** | Bologna, Italy · open to relocation within the EU |
 | **Work authorisation** | No visa sponsorship required in Italy |
 | **Education** | MSc Automation Engineering, University of Bologna, 2026 |
-| **Languages** | English (fluent) · Urdu (native) · Italian (elementary, A1) |
+| **Languages** | English (fluent) · Urdu (native) · Italian (A2, verso B1) |
 
 ## Highlights
 
