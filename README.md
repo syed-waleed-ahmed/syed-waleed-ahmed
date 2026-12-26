@@ -151,7 +151,6 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents and Ten
 - [A2A Python SDK #1724](https://github.com/a2aproject/a2a-python/pull/1724) The OpenAPI document uses the field names the A2A specification requires
 - [Strands Agents #7489](https://github.com/strands-agents/harness-sdk/pull/7489) A child process that ignores the stop signal is ended after a timeout
 - [Docling #6231](https://github.com/docling-project/docling/pull/6231) Structured extraction works with OpenAI's reasoning models
-- [Dreamshift #7842](https://github.com/dreamshiftdev/dreamshift/pull/7842) A request blocked by a guardrail is no longer reported as a wrong API key
 
 </details>
 
