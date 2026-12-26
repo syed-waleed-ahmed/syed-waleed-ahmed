@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.syedwaleedahmed.me/">Portfolio</a> ·
-  <a href="https://drive.google.com/file/d/1aYYWTcgosEV3QP3r3O2Hlf3WqqRkBe_x/view?usp=sharing">Resume</a> ·
+  Resume in <a href="https://drive.google.com/file/d/1vpBkN9QZ8j5KovhrcS45EFwFmFAXeA1w/view?usp=sharing">English</a> and <a href="https://drive.google.com/file/d/1DS_xHFVAXvodxKPrnErfGY63_6f6TJe6/view?usp=sharing">Italian</a> ·
   <a href="https://www.linkedin.com/in/syed-waleed-ahmed/">LinkedIn</a> ·
   <a href="mailto:syedwaleedahmed9@gmail.com">Email</a> ·
   <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a>
