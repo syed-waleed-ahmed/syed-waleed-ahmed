@@ -151,6 +151,10 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents and Ten
 - [A2A Python SDK #1724](https://github.com/a2aproject/a2a-python/pull/1724) The OpenAPI document uses the field names the A2A specification requires
 - [Strands Agents #7489](https://github.com/strands-agents/harness-sdk/pull/7489) A child process that ignores the stop signal is ended after a timeout
 - [Docling #6231](https://github.com/docling-project/docling/pull/6231) Structured extraction works with OpenAI's reasoning models
+- [Mozilla any-llm #1871](https://github.com/mozilla-ai/any-llm/pull/1871) Gemini receives the nested and optional parameters of a tool instead of an empty object or a string
+- [Spotify Luigi #3537](https://github.com/spotify/luigi/pull/3537) Task processes read the command line options again on Linux with Python 3.14
+- [ModelScope EvalScope #2703](https://github.com/modelscope/evalscope/pull/2703) Three vision benchmarks use the configured prompt instead of always sending the default one
+- [Redis RedisVL #953](https://github.com/redis/redis-vl-python/pull/953) An index migration removes the options that the target schema leaves out
 
 </details>
 
