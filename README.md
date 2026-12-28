@@ -109,7 +109,7 @@ Six of my fixes are merged, each with a regression test:
 
 Google imports pull requests into its own repository, so GitHub shows the ADK one as closed.
 
-I also review pull requests in OpenInference, Google ADK, Strands Agents and TensorPass AI Connect, and run each one locally before I approve or comment.
+I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect and AWS MCP Servers, and run each one locally before I approve or comment.
 
 <details>
 <summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
