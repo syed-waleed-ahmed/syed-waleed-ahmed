@@ -141,7 +141,6 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents and Ten
 **TensorPass AI Connect** (TypeScript)
 
 - [#1364](https://github.com/tensorpass/aiconnect/pull/1364) Two tabs that sign in at the same time each get their own answer
-- [#1400](https://github.com/tensorpass/aiconnect/pull/1400) The model disclosure tests pass on Windows
 
 **Other projects**
 
