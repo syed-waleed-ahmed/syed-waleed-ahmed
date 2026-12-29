@@ -48,7 +48,7 @@ Both codebases are proprietary. The [RemindrAI case study](https://www.syedwalee
 
 *Latvia, remote · January to April 2026 · about 240 hours*
 
-- Built an XGBoost model that decides whether two listings are the same grocery product across seven Italian supermarket chains: **97.5% accuracy** and **0.995 ROC-AUC** on balanced held-out product pairs.
+- Built an XGBoost model that decides whether two listings are the same grocery product across seven supermarket chains in Italy: **97.5% accuracy** and **0.995 ROC-AUC** on balanced held-out product pairs.
 - Compared it with a logistic-regression baseline in 5-fold cross-validation: 97.6% against 95.8% accuracy.
 - Built the batch pipeline that scored 24K unlabelled products and proposed matches for 9.2K of them for review.
 
@@ -78,9 +78,9 @@ Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
 *Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 700+ tests*
 
-**[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [Demo](https://campaign-forge.streamlit.app/)<br>
-Turns a product brief into a reviewed marketing campaign with 28 agents and 14 workflow templates. Runs can pause and resume, and citations are checked against the evidence that was retrieved.<br>
-*Python, Pydantic, FastAPI, Streamlit, SQLite · 1,050+ tests, 98% coverage*
+**[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · [Demo](https://campaign-forge.streamlit.app/)<br>
+Turns a product brief into a marketing campaign that a person checks and approves in a web app. 29 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
+*Python, Pydantic, FastAPI, React, TypeScript, SQLite, Streamlit · 3,500+ tests, 98% coverage*
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
