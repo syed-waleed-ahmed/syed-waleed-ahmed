@@ -28,7 +28,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
 - **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,400+ tests and 98% line coverage.
-- **Open source:** six fixes merged in Google ADK, TensorPass AI Connect and Dreamshift, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
+- **Open source:** seven fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
 
 ## Experience
 
@@ -96,7 +96,7 @@ Group projects:
 
 ## Open-source contributions
 
-Six of my fixes are merged, each with a regression test:
+Seven of my fixes are merged, each with a regression test:
 
 | Project | What the fix does | Merged |
 | --- | --- | --- |
@@ -106,6 +106,7 @@ Six of my fixes are merged, each with a regression test:
 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7821) | Two chats that start a dev server shortly after each other no longer get the same port | [af9f72d](https://github.com/dreamshiftdev/dreamshift/commit/af9f72de0394a038ab47bcadc6fd3e22f3b05483) |
 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7834) | OpenRouter models with a routing suffix run with their real context window | [c54950c](https://github.com/dreamshiftdev/dreamshift/commit/c54950c50f977d7ee240a419e1835befb47b173e) |
 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7838) | When a model declines a request, the chat shows its answer instead of ending empty | [0f4c2f3](https://github.com/dreamshiftdev/dreamshift/commit/0f4c2f3ad846945d0f75b138274fc7c307ed4e2b) |
+| [ModelScope EvalScope](https://github.com/modelscope/evalscope/pull/2703) | Three vision benchmarks use the configured prompt instead of always sending the default one | [92f133e](https://github.com/modelscope/evalscope/commit/92f133e657d739ffe43532a22e09a947f3301510) |
 
 Google imports pull requests into its own repository, so GitHub shows the ADK one as closed.
 
@@ -138,10 +139,6 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents, Tensor
 - [#9479](https://github.com/bytedance/deer-flow/pull/9479) An `.env` file saved with a byte-order mark no longer loses its first setting
 - [#9521](https://github.com/bytedance/deer-flow/pull/9521) The filter for uploaded files finds multi-part extensions such as `tar.gz`
 
-**TensorPass AI Connect** (TypeScript)
-
-- [#1364](https://github.com/tensorpass/aiconnect/pull/1364) Two tabs that sign in at the same time each get their own answer
-
 **Other projects**
 
 - [Arize Phoenix #18744](https://github.com/Arize-ai/phoenix/pull/18744) Code evaluators apply their input mapping instead of ignoring it
@@ -152,7 +149,6 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents, Tensor
 - [Docling #6231](https://github.com/docling-project/docling/pull/6231) Structured extraction works with OpenAI's reasoning models
 - [Mozilla any-llm #1871](https://github.com/mozilla-ai/any-llm/pull/1871) Gemini receives the nested and optional parameters of a tool instead of an empty object or a string
 - [Spotify Luigi #3537](https://github.com/spotify/luigi/pull/3537) Task processes read the command line options again on Linux with Python 3.14
-- [ModelScope EvalScope #2703](https://github.com/modelscope/evalscope/pull/2703) Three vision benchmarks use the configured prompt instead of always sending the default one
 - [Redis RedisVL #953](https://github.com/redis/redis-vl-python/pull/953) An index migration removes the options that the target schema leaves out
 
 </details>
