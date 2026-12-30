@@ -28,7 +28,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
 - **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,650+ tests and 98% line coverage.
-- **Open source:** seven fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
+- **Open source:** eight fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
 
 ## Experience
 
@@ -96,11 +96,12 @@ Group projects:
 
 ## Open-source contributions
 
-Seven of my fixes are merged, each with a regression test:
+Eight of my fixes are merged, each with a regression test:
 
 | Project | What the fix does | Merged |
 | --- | --- | --- |
 | [Google ADK](https://github.com/google/adk-python/pull/8690) | Search answers from Vertex AI Search reach the model as text, not as a printed object | [3cd1696](https://github.com/google/adk-python/commit/3cd1696fea4e88784780f22ae6ce5bac94703ee2) |
+| [Google ADK](https://github.com/google/adk-python/pull/8700) | Windows paths reach remote sandboxes correctly and can't slip past the escape check | [ff01fdb](https://github.com/google/adk-python/commit/ff01fdb2cb895c4dcf43f6e133f67e1319c7cd37) |
 | [TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/916) | Requests that set Anthropic's `speed` option are no longer refused with an error | [9d59192](https://github.com/tensorpass/aiconnect/commit/9d591926dd04dc1ffa152272264cd18ecf8db58e) |
 | [TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/917) | Pages with several chat components no longer show the "Ask AI" button twice | [e7e5ab7](https://github.com/tensorpass/aiconnect/commit/e7e5ab7f91656327480927ec15308ee7a578c7a3) |
 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7821) | Two chats that start a dev server shortly after each other no longer get the same port | [af9f72d](https://github.com/dreamshiftdev/dreamshift/commit/af9f72de0394a038ab47bcadc6fd3e22f3b05483) |
@@ -108,7 +109,7 @@ Seven of my fixes are merged, each with a regression test:
 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7838) | When a model declines a request, the chat shows its answer instead of ending empty | [0f4c2f3](https://github.com/dreamshiftdev/dreamshift/commit/0f4c2f3ad846945d0f75b138274fc7c307ed4e2b) |
 | [ModelScope EvalScope](https://github.com/modelscope/evalscope/pull/2703) | Three vision benchmarks use the configured prompt instead of always sending the default one | [92f133e](https://github.com/modelscope/evalscope/commit/92f133e657d739ffe43532a22e09a947f3301510) |
 
-Google imports pull requests into its own repository, so GitHub shows the ADK one as closed.
+Google imports pull requests into its own repository, so GitHub shows the two ADK ones as closed.
 
 I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run each one locally before I approve or comment.
 
@@ -130,7 +131,6 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents, Tensor
 **Google ADK** (Python)
 
 - [#8698](https://github.com/google/adk-python/pull/8698) Spanner search by dot product returns the most similar rows, not the least similar
-- [#8700](https://github.com/google/adk-python/pull/8700) Windows paths reach remote sandboxes correctly and can't slip past the escape check
 - [#8778](https://github.com/google/adk-python/pull/8778) LiteLLM replies in the older `function_call` format run their tool instead of being lost
 - [#8868](https://github.com/google/adk-python/pull/8868) A remote agent no longer receives the replies of agents that run in parallel
 
