@@ -27,7 +27,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
-- **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,400+ tests and 98% line coverage.
+- **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,650+ tests and 98% line coverage.
 - **Open source:** seven fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
 
 ## Experience
@@ -64,7 +64,7 @@ Both codebases are proprietary. The [RemindrAI case study](https://www.syedwalee
 
 **[LLM-as-Judge](https://github.com/syed-waleed-ahmed/LLM-as-Judge)** · [Demo](https://llm-as-judge.streamlit.app/) · [Case study](https://www.syedwaleedahmed.me/work/llm-as-judge/) · [PyPI](https://pypi.org/project/llm-as-judge-platform/)<br>
 Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures that judge against people, and can judge in both orders to offset position bias. In a first check on 30 public pairs, its judge matched 72% of human votes (95% CI 54% to 85%).<br>
-*Python, Pydantic, FastAPI, Streamlit · 1,400+ tests, 98% line coverage*
+*Python, Pydantic, FastAPI, Streamlit · 1,650+ tests, 98% line coverage*
 
 **[Self-Correcting RAG](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG)** · [Demo](https://scrag-web.onrender.com/) · [Case study](https://www.syedwaleedahmed.me/work/self-correcting-rag/)<br>
 Answers questions from documents with hybrid keyword and vector search and checks every claim of the answer against its sources. If the evidence is not enough it searches again, and if the documents don't have the answer, it says so. Load-tested locally to 300 simulated users with the model stubbed.<br>
@@ -80,7 +80,7 @@ Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and
 
 **[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · [Demo](https://campaign-forge.streamlit.app/)<br>
 Turns a product brief into a marketing campaign that a person checks and approves in a web app. 29 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
-*Python, Pydantic, FastAPI, React, TypeScript, SQLite, Streamlit · 3,500+ tests, 98% coverage*
+*Python, Pydantic, FastAPI, React, TypeScript, SQLite, Streamlit · 3,850+ tests, 98% coverage*
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
