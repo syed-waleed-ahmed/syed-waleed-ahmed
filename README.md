@@ -10,7 +10,8 @@
   Resume in <a href="https://drive.google.com/file/d/1vpBkN9QZ8j5KovhrcS45EFwFmFAXeA1w/view?usp=sharing">English</a> and <a href="https://drive.google.com/file/d/1DS_xHFVAXvodxKPrnErfGY63_6f6TJe6/view?usp=sharing">Italian</a> ·
   <a href="https://www.linkedin.com/in/syed-waleed-ahmed/">LinkedIn</a> ·
   <a href="mailto:syedwaleedahmed9@gmail.com">Email</a> ·
-  <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a>
+  <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a> ·
+  <a href="https://www.kaggle.com/syedwaleedahmedd">Kaggle</a>
 </p>
 
 I build LLM applications and the backend systems that keep them reliable. At MemorAIz, an AI startup in Bologna, I designed, built and deployed a multi-tenant service that lets AI assistants schedule reminders and deliver them by Email, WhatsApp, Telegram and Discord. The six AI projects below each have automated tests and a live demo.
@@ -78,9 +79,9 @@ Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
 *Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 850+ tests*
 
-**[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · [Demo](https://campaign-forge.streamlit.app/)<br>
-Turns a product brief into a marketing campaign that a person checks and approves in a web app. 29 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
-*Python, Pydantic, FastAPI, React, TypeScript, SQLite, Streamlit · 4,100+ tests, 98% coverage*
+**[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/)<br>
+Turns a product brief into a marketing campaign that a person checks and approves in a web app. 30 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
+*Python, Pydantic, FastAPI, React, TypeScript, SQLite · 4,100+ tests, 99% coverage*
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
@@ -111,7 +112,7 @@ Eight of my fixes are merged, each with a regression test:
 
 Google imports pull requests into its own repository, so GitHub shows the two ADK ones as closed.
 
-I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run each one locally before I approve or comment.
+I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run the change locally before I approve or comment. Where I could not, the review says so.
 
 <details>
 <summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
