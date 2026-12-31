@@ -10,7 +10,8 @@
   Resume in <a href="https://drive.google.com/file/d/1vpBkN9QZ8j5KovhrcS45EFwFmFAXeA1w/view?usp=sharing">English</a> and <a href="https://drive.google.com/file/d/1DS_xHFVAXvodxKPrnErfGY63_6f6TJe6/view?usp=sharing">Italian</a> ·
   <a href="https://www.linkedin.com/in/syed-waleed-ahmed/">LinkedIn</a> ·
   <a href="mailto:syedwaleedahmed9@gmail.com">Email</a> ·
-  <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a>
+  <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a> ·
+  <a href="https://www.kaggle.com/syedwaleedahmedd">Kaggle</a>
 </p>
 
 I build LLM applications and the backend systems that keep them reliable. At MemorAIz, an AI startup in Bologna, I designed, built and deployed a multi-tenant service that lets AI assistants schedule reminders and deliver them by Email, WhatsApp, Telegram and Discord. The six AI projects below each have automated tests and a live demo.
@@ -111,7 +112,7 @@ Eight of my fixes are merged, each with a regression test:
 
 Google imports pull requests into its own repository, so GitHub shows the two ADK ones as closed.
 
-I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run each one locally before I approve or comment.
+I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run the change locally before I approve or comment. Where I could not, the review says so.
 
 <details>
 <summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
