@@ -153,6 +153,7 @@ I also review pull requests in OpenInference, Google ADK, Strands Agents, Tensor
 - [Mozilla any-llm #1871](https://github.com/mozilla-ai/any-llm/pull/1871) Gemini receives the nested and optional parameters of a tool instead of an empty object or a string
 - [Spotify Luigi #3537](https://github.com/spotify/luigi/pull/3537) Task processes read the command line options again on Linux with Python 3.14
 - [Redis RedisVL #953](https://github.com/redis/redis-vl-python/pull/953) An index migration removes the options that the target schema leaves out
+- [NVIDIA garak #2846](https://github.com/NVIDIA/garak/pull/2846) Command line options with broken JSON stop the scan instead of being dropped
 
 </details>
 
