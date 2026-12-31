@@ -78,7 +78,7 @@ Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to
 
 **[AI Workflow Assistant](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant)** · [Demo](https://ai-workflow-assistant-app.vercel.app) · [Case study](https://www.syedwaleedahmed.me/work/ai-workflow-assistant/)<br>
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
-*Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 1,050+ tests*
+*Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 2,500+ tests*
 
 **[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/)<br>
 Turns a product brief into a marketing campaign that a person checks and approves in a web app. 30 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
