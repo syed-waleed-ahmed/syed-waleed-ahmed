@@ -23,10 +23,12 @@ jobs:
         with:
           persist-credentials: false
 
-      # Every link except LinkedIn and Streamlit. A 404, or any other answer
+      # Every link except LinkedIn, Medium and Streamlit. A 404, or any other answer
       # outside 2xx, fails the job.
       # - LinkedIn answers automated requests with the non-standard status 999
       #   whether or not the profile exists, so it cannot be checked from CI.
+      # - Medium answers a request from CI with 403 Forbidden for a profile that
+      #   exists, so it cannot be checked from CI either.
       # - Streamlit links are checked in the next step.
       # - The Render free-tier demos cold-start and can take a minute or more
       #   to answer, hence the long timeout and the retries.
@@ -41,6 +43,7 @@ jobs:
             --max-retries 2
             --retry-wait-time 10
             --exclude '^https://(www\.)?linkedin\.com/'
+            --exclude '^https://([a-z0-9-]+\.)?medium\.com/'
             --exclude '^https://share\.streamlit\.io/'
             --exclude '^https://[a-z0-9-]+\.streamlit\.app(/|$)'
             README.md
