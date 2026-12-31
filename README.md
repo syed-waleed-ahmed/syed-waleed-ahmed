@@ -11,7 +11,8 @@
   <a href="https://www.linkedin.com/in/syed-waleed-ahmed/">LinkedIn</a> ·
   <a href="mailto:syedwaleedahmed9@gmail.com">Email</a> ·
   <a href="https://huggingface.co/syed-waleed-ahmed">Hugging Face</a> ·
-  <a href="https://www.kaggle.com/syedwaleedahmedd">Kaggle</a>
+  <a href="https://www.kaggle.com/syedwaleedahmedd">Kaggle</a> ·
+  <a href="https://dev.to/syed-waleed-ahmed">DEV</a>
 </p>
 
 I build LLM applications and the backend systems that keep them reliable. At MemorAIz, an AI startup in Bologna, I designed, built and deployed a multi-tenant service that lets AI assistants schedule reminders and deliver them by Email, WhatsApp, Telegram and Discord. The six AI projects below each have automated tests, and a live demo or an app preview.
@@ -77,7 +78,7 @@ Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to
 
 **[AI Workflow Assistant](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant)** · [Demo](https://ai-workflow-assistant-app.vercel.app) · [Case study](https://www.syedwaleedahmed.me/work/ai-workflow-assistant/)<br>
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
-*Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 850+ tests*
+*Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 1,050+ tests*
 
 **[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/)<br>
 Turns a product brief into a marketing campaign that a person checks and approves in a web app. 30 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
