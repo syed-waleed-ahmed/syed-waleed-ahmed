@@ -71,15 +71,15 @@ Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures
 
 **[Self-Correcting RAG](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG)** · [Demo](https://scrag-web.onrender.com/) · [Case study](https://www.syedwaleedahmed.me/work/self-correcting-rag/)<br>
 Answers questions from documents with hybrid keyword and vector search and checks every claim of the answer against its sources. If the evidence is not enough it searches again, and if the documents don't have the answer, it says so. Load-tested locally to 300 simulated users with the model stubbed.<br>
-*Python, FastAPI, PostgreSQL/pgvector, Next.js, Docker · 800+ tests*
+*Python, FastAPI, PostgreSQL/pgvector, ONNX Runtime, Next.js, Docker, Prometheus · 800+ tests*
 
 **[FastAPI Niche Assistant](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model)** · [Demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) · [Case study](https://www.syedwaleedahmed.me/work/fastapi-niche-assistant/) · [Model](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf)<br>
 Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to a 1 GB file and served on CPU; an evaluation gate decides each release. Before compression it scored 0.672 against 0.576 for its base model on 108 held-out questions (95% CI of the gain: 0.051 to 0.141). The score is automatic; no human has graded the answers.<br>
-*Python, PyTorch, PEFT/LoRA, llama.cpp, FastAPI, Cloudflare Workers, Google Cloud Run*
+*Python, PyTorch, PEFT/LoRA, llama.cpp, FastAPI, Google Cloud Run, Cloudflare Workers, Redis, PostgreSQL, Prometheus, Grafana*
 
 **[AI Workflow Assistant](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant)** · [Demo](https://ai-workflow-assistant-app.vercel.app) · [Case study](https://www.syedwaleedahmed.me/work/ai-workflow-assistant/)<br>
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
-*Python, LangGraph, FastAPI, pandas, PostgreSQL, Next.js · 2,500+ tests*
+*Python, LangGraph, FastAPI, pandas, SQLAlchemy, PostgreSQL, Next.js · 2,700+ tests*
 
 **[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/)<br>
 Turns a product brief into a marketing campaign that a person checks and approves in a web app. 30 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
@@ -165,10 +165,11 @@ The [full list with its current status](https://github.com/search?q=author%3Asye
 | --- | --- |
 | **Languages** | Python, TypeScript, JavaScript, SQL |
 | **LLMs and agents** | RAG, tool calling, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM |
-| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
+| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
 | **Backend and web** | FastAPI, REST APIs, Server-Sent Events, Node.js, Next.js, React, Streamlit |
-| **Data** | PostgreSQL, pgvector, Turso/libSQL, Redis, MySQL, SQL Server, ETL |
-| **Delivery and quality** | Docker, GitHub Actions, Google Cloud Run, Cloudflare Workers, Vercel, pytest, Vitest, Playwright, mypy, Git |
+| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Turso/libSQL, Redis, MySQL, SQL Server, ETL |
+| **Cloud and delivery** | Google Cloud (Cloud Run, Artifact Registry, Secret Manager, IAM), Cloudflare Workers, Vercel, Docker, GitHub Actions, Git |
+| **Quality and monitoring** | pytest, Vitest, Playwright, mypy, load testing (Locust, k6), Trivy, CodeQL, Prometheus, Grafana |
 
 ## Education
 
