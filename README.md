@@ -14,7 +14,7 @@
   <a href="https://www.kaggle.com/syedwaleedahmedd">Kaggle</a>
 </p>
 
-I build LLM applications and the backend systems that keep them reliable. At MemorAIz, an AI startup in Bologna, I designed, built and deployed a multi-tenant service that lets AI assistants schedule reminders and deliver them by Email, WhatsApp, Telegram and Discord. The six AI projects below each have automated tests and a live demo.
+I build LLM applications and the backend systems that keep them reliable. At MemorAIz, an AI startup in Bologna, I designed, built and deployed a multi-tenant service that lets AI assistants schedule reminders and deliver them by Email, WhatsApp, Telegram and Discord. The six AI projects below each have automated tests, and a live demo or an app preview.
 
 | | |
 | --- | --- |
