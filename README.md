@@ -83,7 +83,7 @@ Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and
 
 **[Campaign Forge](https://github.com/syed-waleed-ahmed/Campaign-Forge)** · [App preview](https://syed-waleed-ahmed.github.io/Campaign-Forge/)<br>
 Turns a product brief into a marketing campaign that a person checks and approves in a web app. 30 agents run on its own workflow engine, which can pause and resume. Code compares prices and dates with a fact sheet, and citations are checked against the evidence that was retrieved.<br>
-*Python, Pydantic, FastAPI, React, TypeScript, SQLite · 4,100+ tests, 99% coverage*
+*Python, Pydantic, FastAPI, React, TypeScript, SQLite · 4,200+ tests, 99% coverage*
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
