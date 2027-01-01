@@ -74,8 +74,8 @@ Answers questions from documents with hybrid keyword and vector search and check
 *Python, FastAPI, PostgreSQL/pgvector, ONNX Runtime, Next.js, Docker, Prometheus · 800+ tests*
 
 **[FastAPI Niche Assistant](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model)** · [Demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) · [Case study](https://www.syedwaleedahmed.me/work/fastapi-niche-assistant/) · [Model](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf)<br>
-Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to a 1 GB file and served on CPU; an evaluation gate decides each release. Before compression it scored 0.672 against 0.576 for its base model on 108 held-out questions (95% CI of the gain: 0.051 to 0.141). The score is automatic; no human has graded the answers.<br>
-*Python, PyTorch, PEFT/LoRA, llama.cpp, FastAPI, Google Cloud Run, Cloudflare Workers, Redis, PostgreSQL, Prometheus, Grafana*
+Qwen2.5-Coder-1.5B fine-tuned with LoRA on FastAPI questions, then compressed to a 1 GB file and served on CPU; an evaluation gate decides each release. Before compression it scored 0.672 against 0.576 for its base model on 108 held-out questions (95% CI of the gain: 0.051 to 0.141). The score is automatic; no human has graded the answers. An MCP server gives coding agents its documentation search and a check for FastAPI names that do not exist.<br>
+*Python, PyTorch, PEFT/LoRA, llama.cpp, FastAPI, MCP, Google Cloud Run, Cloudflare Workers, Redis, PostgreSQL, Prometheus, Grafana*
 
 **[AI Workflow Assistant](https://github.com/syed-waleed-ahmed/AI-Workflow-Assistant)** · [Demo](https://ai-workflow-assistant-app.vercel.app) · [Case study](https://www.syedwaleedahmed.me/work/ai-workflow-assistant/)<br>
 Analyses spreadsheets: an agent plans the work and calls fixed pandas tools, and the figures in its findings are checked against the computed values. Model output is never run as code.<br>
@@ -164,7 +164,7 @@ The [full list with its current status](https://github.com/search?q=author%3Asye
 | | |
 | --- | --- |
 | **Languages** | Python, TypeScript, JavaScript, SQL |
-| **LLMs and agents** | RAG, tool calling, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM |
+| **LLMs and agents** | RAG, tool calling, MCP, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM |
 | **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
 | **Backend and web** | FastAPI, REST APIs, Server-Sent Events, Node.js, Next.js, React, Streamlit |
 | **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Turso/libSQL, Redis, MySQL, SQL Server, ETL |
