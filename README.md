@@ -31,7 +31,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
 - **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,750+ tests and 98% line coverage.
-- **Open source:** eight fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and more than 50 by others reviewed (December 2026).
+- **Open source:** eight fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and 60 by others reviewed (January 2027).
 
 ## Experience
 
@@ -87,7 +87,7 @@ Turns a product brief into a marketing campaign that a person checks and approve
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
-*Python, CrewAI, LiteLLM, FastAPI, React, PostgreSQL · 500+ tests*
+*Python, CrewAI, LiteLLM, FastAPI, React, PostgreSQL · 600+ tests*
 
 ## Machine learning, computer vision and robotics
 
@@ -114,7 +114,7 @@ Eight of my fixes are merged, each with a regression test:
 
 Google imports pull requests into its own repository, so GitHub shows the two ADK ones as closed.
 
-I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers and IBM ContextForge, and run the change locally before I approve or comment. Where I could not, the review says so.
+I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers, IBM ContextForge and Uber CausalML, and run the change locally before I approve or comment. Where I could not, the review says so.
 
 <details>
 <summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
@@ -164,12 +164,13 @@ The [full list with its current status](https://github.com/search?q=author%3Asye
 | | |
 | --- | --- |
 | **Languages** | Python, TypeScript, JavaScript, SQL |
-| **LLMs and agents** | RAG, tool calling, MCP, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM |
-| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
-| **Backend and web** | FastAPI, REST APIs, Server-Sent Events, Node.js, Next.js, React, Streamlit |
-| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Turso/libSQL, Redis, MySQL, SQL Server, ETL |
-| **Cloud and delivery** | Google Cloud (Cloud Run, Artifact Registry, Secret Manager, IAM), Cloudflare Workers, Vercel, Docker, GitHub Actions, Git |
-| **Quality and monitoring** | pytest, Vitest, Playwright, mypy, load testing (Locust, k6), Trivy, CodeQL, Prometheus, Grafana, Sentry |
+| **LLMs and agents** | RAG, tool calling, MCP, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM, Ragas, Ollama, OpenAI, Groq and Gemini APIs |
+| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, sentence-transformers, FAISS, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
+| **Backend and web** | FastAPI, Pydantic, REST APIs, Server-Sent Events, Node.js, Express, Next.js, React, Vite, Tailwind CSS, TanStack Query, React Flow, Zod, Streamlit, Gradio |
+| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Supabase, Neon, Turso/libSQL, SQLite, Redis, Upstash QStash, MySQL, SQL Server, ETL |
+| **Cloud and delivery** | Google Cloud (Cloud Run, Artifact Registry, Secret Manager, IAM), Cloudflare Workers and Workers AI, Vercel, Render, Docker, Docker Compose, GitHub Actions, Git, Linux |
+| **Quality and monitoring** | pytest, Hypothesis, Vitest, Playwright, mypy, Ruff, load testing (Locust, k6), Trivy, CodeQL, OpenTelemetry, Prometheus, Grafana, Sentry |
+| **Robotics** | ROS 2, Nav2, Gazebo |
 
 ## Education
 
