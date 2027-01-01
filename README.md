@@ -66,7 +66,7 @@ Both codebases are proprietary. The [RemindrAI case study](https://www.syedwalee
 ## AI projects
 
 **[LLM-as-Judge](https://github.com/syed-waleed-ahmed/LLM-as-Judge)** · [Demo](https://llm-as-judge.streamlit.app/) · [Case study](https://www.syedwaleedahmed.me/work/llm-as-judge/) · [PyPI](https://pypi.org/project/llm-as-judge-platform/)<br>
-Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures that judge against people, and can judge in both orders to offset position bias. In a first check on 30 public pairs, its judge matched 72% of human votes (95% CI 54% to 85%).<br>
+Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures that judge against people, and can judge in both orders to offset position bias. On 200 public pairs, its judge matched 66% of human votes (95% CI 60% to 72%), about as often as two people agree with each other.<br>
 *Python, Pydantic, FastAPI, Streamlit · 1,750+ tests, 98% line coverage*
 
 **[Self-Correcting RAG](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG)** · [Demo](https://scrag-web.onrender.com/) · [Case study](https://www.syedwaleedahmed.me/work/self-correcting-rag/)<br>
