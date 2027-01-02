@@ -30,7 +30,7 @@ I build LLM applications and the backend systems that keep them reliable. At Mem
 
 - **Industry experience:** built RemindrAI, a multi-tenant LLM-agent backend with 670 backend tests, and integrated it with its first pilot tenant, the H-FARM Student Assistant.
 - **Machine learning:** built a product-matching model with 97.5% accuracy and 0.995 ROC-AUC on balanced held-out pairs, from 81K product records.
-- **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,750+ tests and 98% line coverage.
+- **Published software:** [LLM-as-Judge](https://pypi.org/project/llm-as-judge-platform/), an LLM evaluation library on PyPI with 1,850+ tests and 98% line coverage.
 - **Open source:** eight fixes merged in Google ADK, TensorPass AI Connect, Dreamshift and ModelScope EvalScope, more than 20 pull requests open in other projects, and 60 by others reviewed (January 2027).
 
 ## Experience
@@ -67,7 +67,7 @@ Both codebases are proprietary. The [RemindrAI case study](https://www.syedwalee
 
 **[LLM-as-Judge](https://github.com/syed-waleed-ahmed/LLM-as-Judge)** · [Demo](https://llm-as-judge.streamlit.app/) · [Case study](https://www.syedwaleedahmed.me/work/llm-as-judge/) · [PyPI](https://pypi.org/project/llm-as-judge-platform/)<br>
 Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures that judge against people, and can judge in both orders to offset position bias. On 200 public pairs, its judge matched 66% of human votes (95% CI 60% to 72%), about as often as two people agree with each other.<br>
-*Python, Pydantic, FastAPI, Streamlit · 1,750+ tests, 98% line coverage*
+*Python, Pydantic, FastAPI, Streamlit · 1,850+ tests, 98% line coverage*
 
 **[Self-Correcting RAG](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG)** · [Demo](https://scrag-web.onrender.com/) · [Case study](https://www.syedwaleedahmed.me/work/self-correcting-rag/)<br>
 Answers questions from documents with hybrid keyword and vector search and checks every claim of the answer against its sources. If the evidence is not enough it searches again, and if the documents don't have the answer, it says so. On 40 public questions that mostly need several passages, it gets 31 right with the second search and 23 without it; one plain generation gets 25. Load-tested locally to 300 simulated users with the model stubbed.<br>
@@ -87,7 +87,7 @@ Turns a product brief into a marketing campaign that a person checks and approve
 
 **[Multi-Agent Research Team](https://github.com/syed-waleed-ahmed/Multi-Agent-Research-Team)** · [Demo](https://multi-agent-research-team-aasz.onrender.com) · [Case study](https://www.syedwaleedahmed.me/work/multi-agent-research-team/)<br>
 Agents search the web and write a cited report, with every step shown live. Links are checked against the pages the search returned, and a run survives a restart or the failure of a model provider. An evaluation on 12 topics found no gain over a single agent.<br>
-*Python, CrewAI, LiteLLM, FastAPI, React, PostgreSQL · 600+ tests*
+*Python, CrewAI, LiteLLM, FastAPI, React, PostgreSQL · 800+ tests*
 
 ## Machine learning, computer vision and robotics
 
@@ -165,11 +165,11 @@ The [full list with its current status](https://github.com/search?q=author%3Asye
 | --- | --- |
 | **Languages** | Python, TypeScript, JavaScript, SQL |
 | **LLMs and agents** | RAG, tool calling, MCP, multi-agent systems, LLM evaluation, prompt-injection defences, LangGraph, LangChain, CrewAI, Mastra, Vercel AI SDK, LiteLLM, Ragas, Ollama, OpenAI, Groq and Gemini APIs |
-| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, sentence-transformers, FAISS, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
-| **Backend and web** | FastAPI, Pydantic, REST APIs, Server-Sent Events, Node.js, Express, Next.js, React, Vite, Tailwind CSS, TanStack Query, React Flow, Zod, Streamlit, Gradio |
-| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Supabase, Neon, Turso/libSQL, SQLite, Redis, Upstash QStash, MySQL, SQL Server, ETL |
-| **Cloud and delivery** | Google Cloud (Cloud Run, Artifact Registry, Secret Manager, IAM), Cloudflare Workers and Workers AI, Vercel, Render, Docker, Docker Compose, GitHub Actions, Git, Linux |
-| **Quality and monitoring** | pytest, Hypothesis, Vitest, Playwright, mypy, Ruff, load testing (Locust, k6), Trivy, CodeQL, OpenTelemetry, Prometheus, Grafana, Sentry |
+| **Machine learning** | PyTorch, Hugging Face, PEFT/LoRA, llama.cpp, ONNX Runtime, sentence-transformers, FastEmbed, FAISS, scikit-learn, XGBoost, OpenCV, pandas, NumPy |
+| **Backend and web** | FastAPI, Pydantic, REST APIs, Server-Sent Events, Node.js, Express, Next.js, React, Vite, Tailwind CSS, TanStack Query, React Flow, React Router, Radix UI, Recharts, Plotly, Zod, Streamlit, Gradio, Resend and HubSpot APIs |
+| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Supabase, Neon, Turso/libSQL, SQLite, Redis, Upstash QStash, MySQL, SQL Server, object storage (S3 API), ETL |
+| **Cloud and delivery** | Google Cloud (Cloud Run, Artifact Registry, Secret Manager, IAM), Cloudflare (Workers, Durable Objects, Turnstile, Workers AI), Vercel, Render, Docker, Docker Compose, GitHub Actions, MkDocs, Git, Linux |
+| **Quality and monitoring** | pytest, Hypothesis, Vitest, Playwright, mypy, Ruff, load testing (Locust, k6), Trivy, CodeQL, pip-audit, OpenTelemetry, Prometheus, Grafana, Sentry |
 | **Robotics** | ROS 2, Nav2, Gazebo |
 
 ## Education
