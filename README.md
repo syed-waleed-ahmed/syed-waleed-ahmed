@@ -117,7 +117,7 @@ Google imports pull requests into its own repository, so GitHub shows the two AD
 I also review pull requests in OpenInference, Google ADK, Strands Agents, TensorPass AI Connect, AWS MCP Servers, IBM ContextForge and Uber CausalML, and run the change locally before I approve or comment. Where I could not, the review says so.
 
 <details>
-<summary><strong>Open pull requests in other projects (December 2026)</strong></summary>
+<summary><strong>Open pull requests in other projects (January 2027)</strong></summary>
 
 <br>
 
