@@ -70,7 +70,7 @@ Evaluates LLM answers, RAG systems and agents with an LLM as the judge, measures
 *Python, Pydantic, FastAPI, Streamlit · 1,850+ tests, 98% line coverage*
 
 **[Self-Correcting RAG](https://github.com/syed-waleed-ahmed/Self-Correcting-RAG)** · [Demo](https://scrag-web.onrender.com/) · [Case study](https://www.syedwaleedahmed.me/work/self-correcting-rag/)<br>
-Answers questions from documents with hybrid keyword and vector search and checks every claim of the answer against its sources. If the evidence is not enough it searches again, and if the documents don't have the answer, it says so. On 40 public questions that mostly need several passages, it gets 31 right with the second search and 23 without it; one plain generation gets 25. Load-tested locally to 300 simulated users with the model stubbed.<br>
+Answers questions from documents with hybrid keyword and vector search and checks every claim of the answer against its sources. If the evidence is not enough it searches again, and it can say that the documents don't have the answer. On 40 public questions over several articles, it gets 31 right with the second search and 23 without it; one plain generation gets 25. On 40 questions about one paragraph, the second search makes no difference (30 with and without it). Load-tested locally to 300 simulated users with the model stubbed.<br>
 *Python, FastAPI, PostgreSQL/pgvector, ONNX Runtime, Next.js, Docker, Prometheus · 800+ tests*
 
 **[FastAPI Niche Assistant](https://github.com/syed-waleed-ahmed/Niche-Finetuned-Model)** · [Demo](https://fastapi-assistant-edge.fastapi-assistant-edge.workers.dev) · [Case study](https://www.syedwaleedahmed.me/work/fastapi-niche-assistant/) · [Model](https://huggingface.co/syed-waleed-ahmed/fastapi-assistant-gguf)<br>
